@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": 6,
+  "revision": 7,
   "entries": [
     {
       "family": "Legion TD",
@@ -1284,6 +1284,325 @@
       "version": "2.1lb",
       "notes": "LobbyWatch hashed the complete file linked in the release post. The same publisher account posted DBZ Tribute Elite 2.1md.",
       "sha1": "f33c869383cf1ad1178591e4c80689782dc9d4d0"
+    },
+    {
+      "family": "Legion TD",
+      "publisher": "Team OZE",
+      "name": "Legion_TD_11.5-beta5_Team_OZE.w3x",
+      "version": "11.5-beta5",
+      "source": "https://github.com/team-oze/Legion-TD/releases/tag/v11.5-beta5",
+      "download_url": "https://github.com/team-oze/Legion-TD/releases/download/v11.5-beta5/Legion_TD_11.5-beta5_Team_OZE.w3x",
+      "sha256": "e3f7594978dd347c13a40ad00a555ca83349296eeb7768ae57255d3ba97bc062",
+      "classification": "trusted_release",
+      "sha1": "786316f69b39883a9d750752447a74ef504d09e0"
+    },
+    {
+      "family": "Legion TD",
+      "publisher": "Team OZE",
+      "name": "Legion_TD_11.5-beta4_Team_OZE.w3x",
+      "version": "11.5-beta4",
+      "source": "https://github.com/team-oze/Legion-TD/releases/tag/v11.5-beta4",
+      "download_url": "https://github.com/team-oze/Legion-TD/releases/download/v11.5-beta4/Legion_TD_11.5-beta4_Team_OZE.w3x",
+      "sha256": "21f3ccc583176a1c8c4d2772588a09e46f476c6b6216b577f70adce5a5a61866",
+      "classification": "trusted_release",
+      "sha1": "ee3c4f4695947143019a0036e42ec60d2cdb9e26"
+    },
+    {
+      "family": "Legion TD",
+      "publisher": "Team OZE",
+      "name": "Legion_TD_11.5-beta3_Team_OZE.w3x",
+      "version": "11.5-beta3",
+      "source": "https://github.com/team-oze/Legion-TD/releases/tag/v11.5-beta3",
+      "download_url": "https://github.com/team-oze/Legion-TD/releases/download/v11.5-beta3/Legion_TD_11.5-beta3_Team_OZE.w3x",
+      "sha256": "05facbcc0fd4b74648d0bd24aba8d3433b517a3e0066ba161bd8cba2c494f702",
+      "classification": "trusted_release",
+      "sha1": "b34450dcfad00db14a220601b52333c3e3679603"
+    },
+    {
+      "family": "Legion TD",
+      "publisher": "Team OZE",
+      "name": "Legion_TD_11.5-beta2_Team_OZE.w3x",
+      "version": "11.5-beta2",
+      "source": "https://github.com/team-oze/Legion-TD/releases/tag/v11.5-beta2",
+      "download_url": "https://github.com/team-oze/Legion-TD/releases/download/v11.5-beta2/Legion_TD_11.5-beta2_Team_OZE.w3x",
+      "sha256": "68cb80192954d18eed034849bf3637eb4f291d1e3305107f55efea599ac42c16",
+      "classification": "trusted_release",
+      "sha1": "fc478305051bd236affb5ed71a9d97e169093324"
+    },
+    {
+      "family": "Legion TD",
+      "publisher": "Team OZE",
+      "name": "Legion_TD_11.5-beta_Team_OZE.w3x",
+      "version": "11.5-beta",
+      "source": "https://github.com/team-oze/Legion-TD/releases/tag/v11.5-beta",
+      "download_url": "https://github.com/team-oze/Legion-TD/releases/download/v11.5-beta/Legion_TD_11.5-beta_Team_OZE.w3x",
+      "sha256": "2a8099b04fc006a4784cb4f5dfbe8822432be9bf1010b550c1634eedaf84c6fa",
+      "classification": "trusted_release",
+      "sha1": "4f4d173e20a425f939aeb7e3fdd3b8a8a57dd55e"
+    },
+    {
+      "family": "Legion TD",
+      "publisher": "Team OZE",
+      "name": "Legion_TD_11.4-hf9_pracmi_W3C_Team_OZE.w3x",
+      "version": "11.4c-hf9 pracmi W3C",
+      "source": "https://github.com/team-oze/Legion-TD/releases/tag/v11.4c-hf9",
+      "download_url": "https://github.com/team-oze/Legion-TD/releases/download/v11.4c-hf9/Legion_TD_11.4-hf9_pracmi_W3C_Team_OZE.w3x",
+      "sha256": "a488fc054f2c2a6cca67c5959616e01fa75b84094d84abb16debad0306dfc753",
+      "classification": "trusted_release",
+      "sha1": "323423efe6855a18413c5a8f05fa99ec64b91bbe"
+    },
+    {
+      "family": "Legion TD",
+      "publisher": "Team OZE",
+      "name": "Legion_TD_11.4-hf9_prccxmix3_W3C_Team_OZE.w3x",
+      "version": "11.4c-hf9 prccxmix3 W3C",
+      "source": "https://github.com/team-oze/Legion-TD/releases/tag/v11.4c-hf9",
+      "download_url": "https://github.com/team-oze/Legion-TD/releases/download/v11.4c-hf9/Legion_TD_11.4-hf9_prccxmix3_W3C_Team_OZE.w3x",
+      "sha256": "176e19c3c2f0ca4741c557345bf409780db678e9429320815b8fcd8eafa73cb8",
+      "classification": "trusted_release",
+      "sha1": "15b60c43e66fb8237c854e7a9907553df6a9661f"
+    },
+    {
+      "family": "Legion TD",
+      "publisher": "Team OZE",
+      "name": "Legion_TD_11.4c-hf9_Team_OZE.w3x",
+      "version": "11.4c-hf9",
+      "source": "https://github.com/team-oze/Legion-TD/releases/tag/v11.4c-hf9",
+      "download_url": "https://github.com/team-oze/Legion-TD/releases/download/v11.4c-hf9/Legion_TD_11.4c-hf9_Team_OZE.w3x",
+      "sha256": "d62e58335975ba8fa94454f34f2c2286c035c1e8845432fda49ce75359442d39",
+      "classification": "trusted_release",
+      "sha1": "7a62ece6715aa6aa52029c2c78aebca7e4fe5f33"
+    },
+    {
+      "family": "Legion TD",
+      "publisher": "Team OZE",
+      "name": "Legion_TD_11.4c-hf8_Team_OZE.w3x",
+      "version": "11.4c-hf8",
+      "source": "https://github.com/team-oze/Legion-TD/releases/tag/v11.4c-hf8",
+      "download_url": "https://github.com/team-oze/Legion-TD/releases/download/v11.4c-hf8/Legion_TD_11.4c-hf8_Team_OZE.w3x",
+      "sha256": "696a3a0549c3fc745eb2796c2d6515167fb8cc958225e52a5cff11488266e9ba",
+      "classification": "trusted_release",
+      "sha1": "ae93d079f56184d27bf2ec67c702c0997688c09a"
+    },
+    {
+      "family": "Legion TD",
+      "publisher": "Team OZE",
+      "name": "Legion_TD_11.4c-hf7_Team_OZE.w3x",
+      "version": "11.4c-hf7",
+      "source": "https://github.com/team-oze/Legion-TD/releases/tag/v11.4c-hf7",
+      "download_url": "https://github.com/team-oze/Legion-TD/releases/download/v11.4c-hf7/Legion_TD_11.4c-hf7_Team_OZE.w3x",
+      "sha256": "cb33ca97bb841e6eec25f157f80cdd57ae39492d2ca476e5b0b7be925e3baee0",
+      "classification": "trusted_release",
+      "sha1": "2f399bf1b10d70c0422dad963460594557ac0726"
+    },
+    {
+      "family": "Legion TD",
+      "publisher": "Team OZE",
+      "name": "Legion_TD_11.4c-hf5_Team_OZE.w3x",
+      "version": "11.4c-hf5",
+      "source": "https://github.com/team-oze/Legion-TD/releases/tag/v11.4c-hf5",
+      "download_url": "https://github.com/team-oze/Legion-TD/releases/download/v11.4c-hf5/Legion_TD_11.4c-hf5_Team_OZE.w3x",
+      "sha256": "fddd093f8d6e5b23f5e82113e4e7b8201414ff863d76c6f9b7734eed3684526c",
+      "classification": "trusted_release",
+      "sha1": "04f923d5ade63f9d42fa52bc22fa8ce51a596a05"
+    },
+    {
+      "family": "Legion TD",
+      "publisher": "Team OZE",
+      "name": "Legion_TD_11.4c-hf3_Team_OZE.w3x",
+      "version": "11.4c-hf3",
+      "source": "https://github.com/team-oze/Legion-TD/releases/tag/v11.4c-hf3",
+      "download_url": "https://github.com/team-oze/Legion-TD/releases/download/v11.4c-hf3/Legion_TD_11.4c-hf3_Team_OZE.w3x",
+      "sha256": "997ed98b0876f975a2da99ed11ee779461734fcfe7fd057cef809ec4682dc461",
+      "classification": "trusted_release",
+      "sha1": "7f5f3e15c46ca0b6bc92d303839a311e54bef294"
+    },
+    {
+      "family": "Legion TD",
+      "publisher": "Team OZE",
+      "name": "Legion_TD_11.4c-hf1_Team_OZE.w3x",
+      "version": "11.4c-hf1",
+      "source": "https://github.com/team-oze/Legion-TD/releases/tag/v11.4c-hf1",
+      "download_url": "https://github.com/team-oze/Legion-TD/releases/download/v11.4c-hf1/Legion_TD_11.4c-hf1_Team_OZE.w3x",
+      "sha256": "968698e838e255025281bafb53ed626ff39e76d278aa972c92696c04f4183b8b",
+      "classification": "trusted_release",
+      "sha1": "724b051695c1931fea5306e06e5d15f2eddd3aed"
+    },
+    {
+      "family": "Legion TD",
+      "publisher": "Team OZE",
+      "name": "Legion_TD_11.4b_Team_OZE.w3x",
+      "version": "11.4b",
+      "source": "https://github.com/team-oze/Legion-TD/releases/tag/v11.4b",
+      "download_url": "https://github.com/team-oze/Legion-TD/releases/download/v11.4b/Legion_TD_11.4b_Team_OZE.w3x",
+      "sha256": "52776bce9c8342442aade3b55016fae9e4e657079a87fce03ca78b2f040071ea",
+      "classification": "trusted_release",
+      "sha1": "4a35a4d8410d203f245a31466a3b3e0a599b2832"
+    },
+    {
+      "family": "Legion TD",
+      "publisher": "Team OZE",
+      "name": "Legion_TD_11.4a-hf1_Team_OZE.w3x",
+      "version": "11.4a-hf1",
+      "source": "https://github.com/team-oze/Legion-TD/releases/tag/v11.4a-hf1",
+      "download_url": "https://github.com/team-oze/Legion-TD/releases/download/v11.4a-hf1/Legion_TD_11.4a-hf1_Team_OZE.w3x",
+      "sha256": "8af76d9b1ab3b585f894a5e18d5ab01cc0de2d2a40715a42387a8f7177faec21",
+      "classification": "trusted_release",
+      "sha1": "742027ff0cfac48b02443ad797fd09f6f1ad11b4"
+    },
+    {
+      "family": "Legion TD",
+      "publisher": "Team OZE",
+      "name": "Legion_TD_11.4a_Team_OZE.w3x",
+      "version": "11.4a",
+      "source": "https://github.com/team-oze/Legion-TD/releases/tag/v11.4a-bnet",
+      "download_url": "https://github.com/team-oze/Legion-TD/releases/download/v11.4a-bnet/Legion_TD_11.4a_Team_OZE.w3x",
+      "sha256": "fdce544896c54f62af2eba5d88d0da80a12e76bc1b07c9b6618d70e711da0955",
+      "classification": "trusted_release",
+      "sha1": "d2846918ebb74dd7a557a92125226bf8afec457a"
+    },
+    {
+      "family": "DBZ Tribute Reforged",
+      "publisher": "DBZ Tribute Reforged",
+      "name": "Tribute_Reforged_2.1d.w3x",
+      "version": "2.1d",
+      "source": "https://github.com/dbz-tribute-reforged/dbz-tribute-reforged/releases/tag/v2.1d",
+      "download_url": "https://github.com/dbz-tribute-reforged/dbz-tribute-reforged/releases/download/v2.1d/Tribute_Reforged_2.1d.w3x",
+      "sha256": "2b55ddb8e307ebfbd04103e1e34cbc992c13aabcbf218038ecb0506065179522",
+      "classification": "trusted_release",
+      "sha1": "9f389aa0aac6d7ebc06e1ab61b02e34e87a7e468"
+    },
+    {
+      "family": "DBZ Tribute Reforged",
+      "publisher": "DBZ Tribute Reforged",
+      "name": "Tribute_Reforged_2.1c.w3x",
+      "version": "2.1c",
+      "source": "https://github.com/dbz-tribute-reforged/dbz-tribute-reforged/releases/tag/v2.1c",
+      "download_url": "https://github.com/dbz-tribute-reforged/dbz-tribute-reforged/releases/download/v2.1c/Tribute_Reforged_2.1c.w3x",
+      "sha256": "d2dcf0a8750b69eb70bf847c7c0907b2be274110240904bb07954bc8dcd610c1",
+      "classification": "trusted_release",
+      "sha1": "236051655eed3883efe13f238e3eedb68058471d"
+    },
+    {
+      "family": "DBZ Tribute Reforged",
+      "publisher": "DBZ Tribute Reforged",
+      "name": "Tribute_Reforged_2.1b.w3x",
+      "version": "2.1b",
+      "source": "https://github.com/dbz-tribute-reforged/dbz-tribute-reforged/releases/tag/v2.1b",
+      "download_url": "https://github.com/dbz-tribute-reforged/dbz-tribute-reforged/releases/download/v2.1b/Tribute_Reforged_2.1b.w3x",
+      "sha256": "4ad41e4832bf71046a79a42048173d8a30c36dd06130bb2cbc0f171c533db635",
+      "classification": "trusted_release",
+      "sha1": "146a6183b93ffe5edec68c7d4cbb856e37ac4266"
+    },
+    {
+      "family": "DBZ Tribute Reforged",
+      "publisher": "DBZ Tribute Reforged",
+      "name": "Tribute_Reforged_2.1a.w3x",
+      "version": "2.1a",
+      "source": "https://github.com/dbz-tribute-reforged/dbz-tribute-reforged/releases/tag/v2.1a",
+      "download_url": "https://github.com/dbz-tribute-reforged/dbz-tribute-reforged/releases/download/v2.1a/Tribute_Reforged_2.1a.w3x",
+      "sha256": "b17708e3fddb885aba4924a9c71c6dc0c7ac6dc90163f6280718896a7ec6e588",
+      "classification": "trusted_release",
+      "sha1": "7ea904335b2997437d9d40ce6c46411a6e87c965"
+    },
+    {
+      "family": "DBZ Tribute Reforged",
+      "publisher": "DBZ Tribute Reforged",
+      "name": "Tribute_Reforged_2.1.w3x",
+      "version": "2.1",
+      "source": "https://github.com/dbz-tribute-reforged/dbz-tribute-reforged/releases/tag/v2.1",
+      "download_url": "https://github.com/dbz-tribute-reforged/dbz-tribute-reforged/releases/download/v2.1/Tribute_Reforged_2.1.w3x",
+      "sha256": "d2bcf2fab14d7c9841ff143862cc545bc264c329824299250b91f02308c6cd0a",
+      "classification": "trusted_release",
+      "sha1": "6a3fe763cf41ac9709e0a3da24869d42fb2b4378"
+    },
+    {
+      "family": "DBZ Tribute Reforged",
+      "publisher": "DBZ Tribute Reforged",
+      "name": "Tribute_Reforged_2.0c.w3x",
+      "version": "2.0c",
+      "source": "https://github.com/dbz-tribute-reforged/dbz-tribute-reforged/releases/tag/v2.0c",
+      "download_url": "https://github.com/dbz-tribute-reforged/dbz-tribute-reforged/releases/download/v2.0c/Tribute_Reforged_2.0c.w3x",
+      "sha256": "bfa8b0e00166a9a1ce1afc88a28b88a9121f86a331b873855ecc8beb419a9fd4",
+      "classification": "trusted_release",
+      "sha1": "476c8dd06d75423b195d0061ad48065532a8ea2b"
+    },
+    {
+      "family": "DBZ Tribute Reforged",
+      "publisher": "DBZ Tribute Reforged",
+      "name": "Tribute_Reforged_2.0b.w3x",
+      "version": "2.0b",
+      "source": "https://github.com/dbz-tribute-reforged/dbz-tribute-reforged/releases/tag/v2.0b",
+      "download_url": "https://github.com/dbz-tribute-reforged/dbz-tribute-reforged/releases/download/v2.0b/Tribute_Reforged_2.0b.w3x",
+      "sha256": "e75eee17a4bbac267142f35d6d4f4efbedf7e3d7ee2d17b43d62200b8313f486",
+      "classification": "trusted_release",
+      "sha1": "1d5a933733a9dd6dd8e2b5fb27e7eb8af9345b95"
+    },
+    {
+      "family": "DBZ Tribute Reforged",
+      "publisher": "DBZ Tribute Reforged",
+      "name": "Tribute_Reforged_2.0a.w3x",
+      "version": "2.0a",
+      "source": "https://github.com/dbz-tribute-reforged/dbz-tribute-reforged/releases/tag/v2.0a",
+      "download_url": "https://github.com/dbz-tribute-reforged/dbz-tribute-reforged/releases/download/v2.0a/Tribute_Reforged_2.0a.w3x",
+      "sha256": "c4b5ca80ba426a6852b7db6a133b2ff6ee87b3f89b75afc6c11f064e4b38ee25",
+      "classification": "trusted_release",
+      "sha1": "734a6a587926aa0b43bb35c8e4b66d39c0631eda"
+    },
+    {
+      "family": "DBZ Tribute Reforged",
+      "publisher": "DBZ Tribute Reforged",
+      "name": "Tribute_Reforged_2.0.w3x",
+      "version": "2.0",
+      "source": "https://github.com/dbz-tribute-reforged/dbz-tribute-reforged/releases/tag/v2.0",
+      "download_url": "https://github.com/dbz-tribute-reforged/dbz-tribute-reforged/releases/download/v2.0/Tribute_Reforged_2.0.w3x",
+      "sha256": "fbff253a1a641753c2b46a386f37712e5c19e443c7083d21be22ec0cf43e6d75",
+      "classification": "trusted_release",
+      "sha1": "821f444cfb39dcdbaf8c667118e90b68482c522d"
+    },
+    {
+      "family": "DBZ Tribute Reforged",
+      "publisher": "DBZ Tribute Reforged",
+      "name": "Tribute_Reforged_1.03b.w3x",
+      "version": "1.03b",
+      "source": "https://github.com/dbz-tribute-reforged/dbz-tribute-reforged/releases/tag/version-1.03b",
+      "download_url": "https://github.com/dbz-tribute-reforged/dbz-tribute-reforged/releases/download/version-1.03b/Tribute_Reforged_1.03b.w3x",
+      "sha256": "4b27baac58ac7100386d49432786ad3033eb03b9d6d7b11e3a8a38880302ca10",
+      "classification": "trusted_release",
+      "sha1": "5670b4fec92853e35bcdcbe1474792f351ee0598"
+    },
+    {
+      "family": "DBZ Tribute Reforged",
+      "publisher": "DBZ Tribute Reforged",
+      "name": "Tribute_Reforged_1.03a.w3x",
+      "version": "1.03a",
+      "source": "https://github.com/dbz-tribute-reforged/dbz-tribute-reforged/releases/tag/version-1.03a",
+      "download_url": "https://github.com/dbz-tribute-reforged/dbz-tribute-reforged/releases/download/version-1.03a/Tribute_Reforged_1.03a.w3x",
+      "sha256": "050079da7be67d4ebae0ad29fd97f82efc9f7a43f69341ad78f87897d60ca20f",
+      "classification": "trusted_release",
+      "sha1": "0bf5c88cf8f2aa45fc23181fb53238eb85c70e2d"
+    },
+    {
+      "family": "DBZ Tribute Reforged",
+      "publisher": "DBZ Tribute Reforged",
+      "name": "Tribute_Reforged_1.03.w3x",
+      "version": "1.03",
+      "source": "https://github.com/dbz-tribute-reforged/dbz-tribute-reforged/releases/tag/version-1.03",
+      "download_url": "https://github.com/dbz-tribute-reforged/dbz-tribute-reforged/releases/download/version-1.03/Tribute_Reforged_1.03.w3x",
+      "sha256": "c9510c59086b692fe29ab2628a246602702e38872717d5020aabc40e8cdc6193",
+      "classification": "trusted_release",
+      "sha1": "a5163a19911ff1fa8b7c26700754b0f4d0e76367"
+    },
+    {
+      "family": "DBZ Tribute Reforged",
+      "publisher": "DBZ Tribute Reforged",
+      "name": "Tribute_Reforged_1.02.w3x",
+      "version": "1.02",
+      "source": "https://github.com/dbz-tribute-reforged/dbz-tribute-reforged/releases/tag/version-1.02",
+      "download_url": "https://github.com/dbz-tribute-reforged/dbz-tribute-reforged/releases/download/version-1.02/Tribute_Reforged_1.02.w3x",
+      "sha256": "40b5341c8c035557dfa0bd4969995784e62a3cbe7d95b948091a38875f3ee815",
+      "classification": "trusted_release",
+      "sha1": "972653a5b052fcc7e5341d9e18cce82c3544cf85"
     }
   ]
 }
