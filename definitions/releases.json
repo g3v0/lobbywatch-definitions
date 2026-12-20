@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": 8,
+  "revision": 10,
   "entries": [
     {
       "family": "Legion TD",
@@ -1483,6 +1483,253 @@
       "sha256": "40b5341c8c035557dfa0bd4969995784e62a3cbe7d95b948091a38875f3ee815",
       "classification": "trusted_release",
       "sha1": "972653a5b052fcc7e5341d9e18cce82c3544cf85"
+    },
+    {
+      "family": "Direct Strike",
+      "publisher": "LazZ",
+      "name": "Direct Strike 6.5.13f.w3x",
+      "version": "6.5.13f",
+      "source": "https://www.hiveworkshop.com/threads/direct-strike.328159/",
+      "sha256": "c0508527b1e1d9af728eeeb835ed054ccb318e7d02f7ee451603677cfc1a8863",
+      "classification": "trusted_release",
+      "sha1": "507bd1d2fe2817e76190e8ee2dc22d44ecdec678"
+    },
+    {
+      "family": "Battle Tanks",
+      "publisher": "Battle Tanks Team",
+      "name": "Battle_Tanks_9.23c.w3x",
+      "version": "9.23c",
+      "sha1": "e996076d1e8224960ca765f58e187ad85bc65deb",
+      "sha256": "8389835f17b3c277f5627d5f77c282d4a94cad971993311e43a0910cab9ef95c",
+      "classification": "trusted_release"
+    },
+    {
+      "family": "Battle Tanks",
+      "publisher": "Battle Tanks Team",
+      "name": "Battle_Tanks_9.23b.w3x",
+      "version": "9.23b",
+      "sha1": "deb7256cd8be56cdae49ebd32ba5415e058fb402",
+      "sha256": "62f49fa40ffdfe2078e533041f19b4506cde6caab02cb5014bbeadcdc968bb09",
+      "classification": "trusted_release"
+    },
+    {
+      "family": "Battle Tanks",
+      "publisher": "Battle Tanks Team",
+      "name": "Battle_Tanks_9.23a.w3x",
+      "version": "9.23a",
+      "sha1": "0b7ff48e9146901ddb0d56d3a96258a77f49b246",
+      "sha256": "4b442a44702c0a46b1e23e25aa94bb1dbbe75c7be6f31aa7605ac56a5b1aeb43",
+      "classification": "trusted_release"
+    },
+    {
+      "family": "Battle Tanks",
+      "publisher": "Battle Tanks Team",
+      "name": "Battle_Tanks_923.w3x",
+      "version": "9.23",
+      "sha1": "550597821a1efa29938c52331bea4fdce2e4bc00",
+      "sha256": "a0a96c487189f36599d8df854d293f47f2cb4807eeb3ab81922211da591d36bf",
+      "classification": "trusted_release"
+    },
+    {
+      "family": "Battle Tanks",
+      "publisher": "Battle Tanks Team",
+      "name": "Battle_Tanks_9.22b_Protected.w3x",
+      "version": "9.22b",
+      "sha1": "879df09e078a6ec7d1f0251cb89c0fbd1ec7850d",
+      "sha256": "9caf6e3b04b7f3d9d058965353c4e9b4371287cb163688d4c5272744e0ff186a",
+      "classification": "trusted_release"
+    },
+    {
+      "family": "Battle Tanks",
+      "publisher": "Battle Tanks Team",
+      "name": "Battle_Tanks_9.21d_Protected.w3x",
+      "version": "9.21d",
+      "sha1": "fcb1413f722b9f130d9cb00ab52a939924a6d4cc",
+      "sha256": "c4dc6cc8c30ad03ce4d61bd81e32407bb0f092c2b0490167b3b0629643476aae",
+      "classification": "trusted_release"
+    },
+    {
+      "family": "Battle Tanks",
+      "publisher": "Battle Tanks Team",
+      "name": "Battle_Tanks_9.21c_Protected.w3x",
+      "version": "9.21c",
+      "sha1": "5c7f521daaaf9810484c25c25e3f23dce7d6da79",
+      "sha256": "7680db6207ba9e9ad8e804cf93c5d23ff392cbb2ae8d37c487272985e6c13091",
+      "classification": "trusted_release"
+    },
+    {
+      "family": "Battle Tanks",
+      "publisher": "Battle Tanks Team",
+      "name": "Battle_Tanks_9.21b_Protected.w3x",
+      "version": "9.21b",
+      "sha1": "aff72ebd58067172405742d899900d2dc15e8a21",
+      "sha256": "8a448c4c1c706c52e9a664836256b3258c1486a9f9ceb20566176857b77ee813",
+      "classification": "trusted_release"
+    },
+    {
+      "family": "Battle Tanks",
+      "publisher": "Battle Tanks Team",
+      "name": "Battle_Tanks_9.21_Protected.w3x",
+      "version": "9.21",
+      "sha1": "f3729614713160f5930e024df119725764489d92",
+      "sha256": "9c692e1409b2f31494ce1cee89ed80ca187d8f567a87789860550dd47d1f3a6a",
+      "classification": "trusted_release"
+    },
+    {
+      "family": "Battle Tanks",
+      "publisher": "Battle Tanks Team",
+      "name": "Battle_Tanks_9.20b_Protected.w3x",
+      "version": "9.20b",
+      "sha1": "54426375d8a7f5b43a9fe261efc668c44a8ed5f1",
+      "sha256": "c1524a9b7091104fee81196b73ac6f1811e4e1d11ca450de9ca00994b6106299",
+      "classification": "trusted_release"
+    },
+    {
+      "family": "Battle Tanks",
+      "publisher": "Battle Tanks Team",
+      "name": "Battle_Tanks_9.19_Protected.w3x",
+      "version": "9.19",
+      "sha1": "568a2ca2e6ae044bd1ef1ca09f314497bcf1b113",
+      "sha256": "8f7732baa29f8162b0bac86db2917be4376c11944d8e656715627dcbc1959e44",
+      "classification": "trusted_release"
+    },
+    {
+      "family": "Battle Tanks",
+      "publisher": "Battle Tanks Team",
+      "name": "Battle_Tanks_9.19_Beta_1_P.w3x",
+      "version": "9.19-beta1",
+      "sha1": "c60c2679091077a85023afdee4c61280d3f8fa6b",
+      "sha256": "ff45637b03819e9282b38e700605fae27d9dfeb9fa88f44633b69479c868a7a4",
+      "classification": "trusted_release"
+    },
+    {
+      "family": "Battle Tanks",
+      "publisher": "Battle Tanks Team",
+      "name": "Battle_Tanks_9.18_Protected.w3x",
+      "version": "9.18",
+      "sha1": "c2df729c9ec846402614211b48ad5dd58e85467f",
+      "sha256": "1695e228c5d7aa3a4a0473c72f002c5e148e7b8808b6d8e487053d547dd19050",
+      "classification": "trusted_release"
+    },
+    {
+      "family": "Battle Tanks",
+      "publisher": "Battle Tanks Team",
+      "name": "Battle_Tanks_9.18_Beta_1_P.w3x",
+      "version": "9.18-beta1",
+      "sha1": "cf9c1f98ffac1bcb5e24409051e2f4db646fb870",
+      "sha256": "16499fd483abbd71bf341666671d9eb3c918badfb3116852a3e62fa97526f805",
+      "classification": "trusted_release"
+    },
+    {
+      "family": "Battle Tanks",
+      "publisher": "Battle Tanks Team",
+      "name": "Battle_Tanks_9.17b_Protected.w3x",
+      "version": "9.17b",
+      "sha1": "dbce420497b74201275b8dcc3ef1d43ba8e96521",
+      "sha256": "d82ef63a7f68c2f6a32579edd75636c393332503d80eacf1a469361199373212",
+      "classification": "trusted_release"
+    },
+    {
+      "family": "Battle Tanks",
+      "publisher": "Battle Tanks Team",
+      "name": "Battle_Tanks_9.17_Protected.w3x",
+      "version": "9.17",
+      "sha1": "cc9569b067b2c3c49c23b2e594df9769f75dfee9",
+      "sha256": "80bd126540e1b11eca63eff73897b5fda9382841c4c14fd636175e87ba169c33",
+      "classification": "trusted_release"
+    },
+    {
+      "family": "Battle Tanks",
+      "publisher": "Battle Tanks Team",
+      "name": "Battle_Tanks_9.16_Protected.w3x",
+      "version": "9.16",
+      "sha1": "ff99aed45f2b3a41c6d441318bea283ad5f2dc12",
+      "sha256": "e12835a62a9ce6e03fdd29b324015fe157c4b5e4ea6bde29364b5a28a87a8321",
+      "classification": "trusted_release"
+    },
+    {
+      "family": "Battle Tanks",
+      "publisher": "Battle Tanks Team",
+      "name": "Battle_Tanks_9.15_Protected.w3x",
+      "version": "9.15",
+      "sha1": "b62ba2dbd311ea821542c3ad20ca78a350ea3244",
+      "sha256": "ee81be6d29ce1f1daabe0def5f87777495bf8d0c4a2eb6a99ae6eb56bd257fcb",
+      "classification": "trusted_release"
+    },
+    {
+      "family": "Battle Tanks",
+      "publisher": "Battle Tanks Team",
+      "name": "Battle_Tanks_9.15_Beta_2_P.w3x",
+      "version": "9.15-beta2",
+      "sha1": "6ee9d35fa92111f3f7ab8354232a1946e59eebe1",
+      "sha256": "207663aa554671d142a4132ce89d859a54316947403eba7574a06bf67808ae17",
+      "classification": "trusted_release"
+    },
+    {
+      "family": "YouTD",
+      "publisher": "YouTD community",
+      "name": "YouTD_v1.2_R2_icecrown.w3x",
+      "version": "1.2 R2 (Icecrown)",
+      "sha1": "a716c82b2b214b947e8956c442cf69b76a6ac432",
+      "sha256": "0a3159cb6dc56950c647e0b3ee68ac91f58a127b86aa95f303d8e13de03ed819",
+      "classification": "trusted_release",
+      "source": "https://youtd.co/",
+      "download_url": "https://assets.youtd.co/youtd/assets/d/0a3159cb6dc56950/YouTD_v1.2_R2_icecrown.w3x"
+    },
+    {
+      "family": "YouTD",
+      "publisher": "YouTD community",
+      "name": "YouTD_v1.2_R2_ruins.w3x",
+      "version": "1.2 R2 (Ruins)",
+      "sha1": "54f825773d633a7cfb0562cc2b4e379989665e63",
+      "sha256": "4e85f6197274cec49540a4b4c5902f4e7287558b258d8913e90889c8e7f30281",
+      "classification": "trusted_release",
+      "source": "https://youtd.co/",
+      "download_url": "https://assets.youtd.co/youtd/assets/d/4e85f6197274cec4/YouTD_v1.2_R2_ruins.w3x"
+    },
+    {
+      "family": "YouTD",
+      "publisher": "YouTD community",
+      "name": "YouTD_v1.2d_icecrown_f.w3x",
+      "version": "1.2d (Icecrown)",
+      "sha1": "43af78584a67be36fc8fd6aa868f7894faf2e25c",
+      "sha256": "51c90acf09f56d0f394c95ff443cefbf3a7d474b14e8d36cf6e8c4900d9ab27b",
+      "classification": "trusted_release",
+      "source": "https://youtd.co/",
+      "download_url": "https://assets.youtd.co/youtd/assets/d/51c90acf09f56d0f/YouTD_v1.2d_icecrown_f.w3x"
+    },
+    {
+      "family": "YouTD",
+      "publisher": "YouTD community",
+      "name": "YouTD_v1.2d_ruins_f.w3x",
+      "version": "1.2d (Ruins)",
+      "sha1": "0e027fd16c851439913322d325305d7e6ba640ea",
+      "sha256": "86bb46642629303da1696c9450b7619d160ae90168060020f2adb2726f14ba39",
+      "classification": "trusted_release",
+      "source": "https://youtd.co/",
+      "download_url": "https://assets.youtd.co/youtd/assets/d/86bb46642629303d/YouTD_v1.2d_ruins_f.w3x"
+    },
+    {
+      "family": "YouTD",
+      "publisher": "YouTD community",
+      "name": "YouTD_v1.2d_ashenvale_f.w3x",
+      "version": "1.2d (Ashenvale)",
+      "sha1": "bdd55ef8a5dc29a28533f546b2f33cdf3c16e5b3",
+      "sha256": "98fe30fd484e0151c0519eafe184b876b803ab01590565d740be2d119d4677ba",
+      "classification": "trusted_release",
+      "source": "https://youtd.co/",
+      "download_url": "https://assets.youtd.co/youtd/assets/d/98fe30fd484e0151/YouTD_v1.2d_ashenvale_f.w3x"
+    },
+    {
+      "family": "YouTD",
+      "publisher": "YouTD community",
+      "name": "YouTD_v1.2d_dungeon_f.w3x",
+      "version": "1.2d (Dungeon)",
+      "sha1": "eba779c125103455ff7d05aa7b3c0b84a727fd8c",
+      "sha256": "27219a0392270c55c16ce76680f9d38692d393b3427b60f4203721e0982fe8ea",
+      "classification": "trusted_release",
+      "source": "https://youtd.co/",
+      "download_url": "https://assets.youtd.co/youtd/assets/d/27219a0392270c55/YouTD_v1.2d_dungeon_f.w3x"
     }
   ]
 }
