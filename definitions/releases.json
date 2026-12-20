@@ -1,6 +1,135 @@
 {
-  "schema_version": 1,
-  "revision": 11,
+  "schema_version": 2,
+  "revision": 12,
+  "series": [
+    {
+      "family": "Battle Tanks",
+      "publisher": "Battle Tanks Team",
+      "homepage": "https://btanks.net/wordpress/",
+      "discord": "https://discord.gg/FbbGbHj",
+      "channel": "Discord",
+      "update_mode": "automatic",
+      "editions": [
+        "Standard",
+        "Protected",
+        "Beta"
+      ],
+      "update_note": "A new standard map attached to an original post by an approved author in the map versions channel can be signed automatically. Betas, protected builds, edits and replacements need review.",
+      "coverage": "The public website can lag behind Discord. Use the release channel to find newer files."
+    },
+    {
+      "family": "DBZ Tribute Elite",
+      "publisher": "DBZ Tribute Elite",
+      "discord": "https://discord.gg/vayXJSZ",
+      "channel": "Discord",
+      "update_mode": "automatic",
+      "editions": [
+        "Standard",
+        "Rando"
+      ],
+      "update_note": "Standard releases from approved authors can qualify through a single attachment or an approved Drive link. Rando editions and conflicting uploads need review.",
+      "coverage": "The DBZ Tribute server hosts several series. Use the Elite release posts for this branch."
+    },
+    {
+      "family": "DBZ Tribute Hollow",
+      "publisher": "DBZ Tribute Hollow",
+      "discord": "https://discord.gg/vayXJSZ",
+      "channel": "Discord",
+      "update_mode": "manual",
+      "editions": [],
+      "update_note": "The watcher monitors Hollow announcements. A reviewer confirms the maintainer and the playable file before signing a new hash.",
+      "coverage": "The shared DBZ Tribute server also hosts Elite and Reforged. Their releases do not verify Hollow files."
+    },
+    {
+      "family": "DBZ Tribute Reforged",
+      "publisher": "DBZ Tribute Reforged",
+      "homepage": "https://github.com/dbz-tribute-reforged/dbz-tribute-reforged",
+      "release_page": "https://github.com/dbz-tribute-reforged/dbz-tribute-reforged/releases",
+      "discord": "https://discord.gg/vayXJSZ",
+      "channel": "GitHub",
+      "update_mode": "automatic",
+      "editions": [],
+      "update_note": "New GitHub assets can qualify after the repository, tag, filename and file hashes agree. A missing digest or a changed upload requires review.",
+      "coverage": "Older releases without GitHub digests use measurements of the original files."
+    },
+    {
+      "family": "Direct Strike",
+      "publisher": "LazZ",
+      "homepage": "https://www.directstrike.net/download",
+      "release_page": "https://www.hiveworkshop.com/threads/direct-strike.328159/",
+      "discord": "https://discord.gg/YXRuCXS7hw",
+      "channel": "Hive",
+      "update_mode": "manual",
+      "editions": [],
+      "update_note": "A patch announcement supplies a version. A reviewer must measure the playable Hive download to add its hashes to the signed catalog.",
+      "coverage": "Use Open source to download the map from Hive. A qualifying new download can earn local trust on this PC.",
+      "client_check": "patch",
+      "client_note": "Check patch notes for an announced version. A file hash is required to verify a copy. Open the source to find the Hive download."
+    },
+    {
+      "family": "Legion TD",
+      "publisher": "Team OZE",
+      "homepage": "https://github.com/team-oze/Legion-TD",
+      "release_page": "https://github.com/team-oze/Legion-TD/releases",
+      "discord": "https://discord.gg/dhtvnvH",
+      "channel": "GitHub",
+      "update_mode": "automatic",
+      "editions": [
+        "Battle.net",
+        "W3Champions"
+      ],
+      "update_note": "Qualifying Team OZE releases are checked against GitHub asset hashes and added automatically. Changed files under an existing version need review.",
+      "coverage": "Battle.net and W3Champions files have separate identities. Signed definitions also supply the SHA-1 used in lobbies.",
+      "client_check": "github",
+      "client_note": "LobbyWatch reads Team OZE release metadata and available SHA-256 hashes directly from GitHub without downloading maps."
+    },
+    {
+      "family": "Tower Survivors",
+      "publisher": "Nethalythic",
+      "release_page": "https://www.hiveworkshop.com/threads/tower-survivors.353429/",
+      "discord": "https://discord.gg/eUMdqAGyrb",
+      "channel": "Discord",
+      "update_mode": "automatic",
+      "editions": [],
+      "update_note": "New files from approved original Discord posts can qualify automatically. Conflicts and replacements need review.",
+      "coverage": "Official version numbers can jump. A jump from 1.90 to 1.95 does not imply that each intermediate number was released or that a file is missing.",
+      "client_check": "hive",
+      "client_note": "A successful Hive check confirms the listed version for 30 minutes. Only matching hashes verify a file."
+    },
+    {
+      "family": "Tower Survivors: Endless Ascension",
+      "channel": "File review",
+      "update_mode": "review_only",
+      "editions": [],
+      "update_note": "Only reviewed warnings and unofficial variants are listed. No verified release channel is established for this series.",
+      "coverage": "This series is separate from Tower Survivors. Its releases cannot inherit the other series’ publisher trust."
+    },
+    {
+      "family": "Xnd Hero Siege",
+      "publisher": "Marchombre",
+      "release_page": "https://www.hiveworkshop.com/threads/xnd-hero-siege-1-55.316255/",
+      "discord": "https://discord.gg/nQf4KUbmnr",
+      "channel": "Hive",
+      "update_mode": "manual",
+      "editions": [],
+      "update_note": "Open the Hive source and select a version from the ZIP. A matching new download can earn local trust on this PC while its public hashes await review.",
+      "coverage": "One ZIP can contain multiple versions. Each playable map is checked separately."
+    },
+    {
+      "family": "YouTD",
+      "publisher": "YouTD community",
+      "release_page": "https://youtd.co/",
+      "discord": "https://discord.gg/KMAAvJg",
+      "channel": "Website",
+      "update_mode": "automatic",
+      "editions": [
+        "Classic",
+        "Reforged"
+      ],
+      "update_note": "New downloads can be signed automatically when both checks agree on the complete set of files and their hashes. New tilesets, ambiguous uploads and replacements need review.",
+      "coverage": "Classic and Reforged advance separately. Compare releases within the same edition and tileset."
+    }
+  ],
   "entries": [
     {
       "family": "Legion TD",
@@ -77,7 +206,8 @@
       "sha1": "84dbdc44b3d21d6c54decca959862fd5dece4aa3",
       "sha256": "6003f067df45004596e1243e95e87df834bbcb94508fae9473115ddba8a1fdae",
       "classification": "trusted_release",
-      "source": "https://github.com/dbz-tribute-reforged/dbz-tribute-reforged/releases/tag/version-2.1e"
+      "source": "https://github.com/dbz-tribute-reforged/dbz-tribute-reforged/releases/tag/version-2.1e",
+      "download_url": "https://github.com/dbz-tribute-reforged/dbz-tribute-reforged/releases/download/version-2.1e/Tribute_Reforged_2.1e.w3x"
     },
     {
       "family": "DBZ Tribute Hollow",

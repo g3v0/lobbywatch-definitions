@@ -1,12 +1,41 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "MapWard reviewed release definitions",
+  "title": "LobbyWatch reviewed release definitions",
   "type": "object",
   "additionalProperties": false,
   "required": ["schema_version", "revision", "entries"],
+  "if": {"properties": {"schema_version": {"const": 2}}},
+  "then": {"required": ["series"]},
+  "else": {"not": {"required": ["series"]}},
   "properties": {
-    "schema_version": {"const": 1},
+    "schema_version": {"enum": [1, 2]},
     "revision": {"type": "integer", "minimum": 1, "maximum": 2147483647},
+    "series": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 512,
+      "description": "One display record for each family. Only the root can change this metadata. It confers no publishing authority.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["family", "channel", "update_mode", "editions", "update_note", "coverage"],
+        "dependentRequired": {"client_check": ["client_note"], "client_note": ["client_check"]},
+        "properties": {
+          "family": {"type": "string", "minLength": 1, "maxLength": 128},
+          "publisher": {"type": "string", "minLength": 1, "maxLength": 128},
+          "channel": {"type": "string", "minLength": 1, "maxLength": 32},
+          "update_mode": {"enum": ["automatic", "manual", "review_only"]},
+          "homepage": {"type": "string", "maxLength": 2048, "pattern": "^https://"},
+          "release_page": {"type": "string", "maxLength": 2048, "pattern": "^https://"},
+          "discord": {"type": "string", "pattern": "^https://discord\\.gg/[A-Za-z0-9_-]{2,64}$"},
+          "editions": {"type": "array", "maxItems": 16, "uniqueItems": true, "items": {"type": "string", "minLength": 1, "maxLength": 64}},
+          "update_note": {"type": "string", "minLength": 1, "maxLength": 512},
+          "coverage": {"type": "string", "minLength": 1, "maxLength": 512},
+          "client_check": {"enum": ["github", "hive", "patch"]},
+          "client_note": {"type": "string", "minLength": 1, "maxLength": 512}
+        }
+      }
+    },
     "entries": {
       "type": "array",
       "maxItems": 20000,
