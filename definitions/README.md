@@ -4,17 +4,27 @@
 
 LobbyWatch can read and hash a map without a signature. A hash identifies the bytes. The signature tells the app that the holder of the LobbyWatch signing key approved the catalog that pairs those bytes with a release or warning. Changing a filename, a hash or a verdict in the catalog invalidates that signature. A verified match still depends on the quality of the original review.
 
-LobbyWatch embeds the signed `bundled.json` and its ECDSA public verification key (`public-key.der`) at build time. The online catalog can advance between builds. Revision 12 contains 173 trusted releases, three known cheats and one unofficial variant across ten series.
+LobbyWatch embeds the signed `bundled.json` and its ECDSA public verification key (`public-key.der`) at build time. The online catalog can advance between builds. Revision 13 contains 173 trusted releases, three known cheats and one unofficial variant across ten series.
 
 ## Series and sources
 
-The signed payload now uses schema 2. Each `family` has a single record in `series`. It describes the publisher, release channel, editions, coverage and update process shown in **Supported maps**. The root signature covers these records alongside the file hashes. The outer signature envelope stays at version 1. Clients that only understand payload version 1 keep their last accepted catalog until updated.
+**Use LobbyWatch 1.12.0-rc.46 or later for revision 13.** Older clients keep the last catalog they understand. The new reader also accepts previous signed catalogs.
+
+In schema 3, each record in `series` has a stable `series_id`. File records carry that ID and the current display name in `family`. Keep the ID when a display name changes. Each release series has exactly one `primary` source in `sources`. The `secondary` role identifies another reviewed page and `contact` identifies a community invitation. Only the primary identifies the release authority. Warning-only series have no release authority. A link never grants publishing permissions.
+
+- `edition` distinguishes release lines such as Classic and Reforged. YouTD files also record `tileset`.
+- `released_on` gives the publisher’s UTC calendar date where verified. Revision 13 includes 30 dates from GitHub releases. A missing date means unknown.
+- For warnings, `name` is an observed filename and `version` is the claimed version. Local copy suffixes can vary. The legitimate Legion TD beta3 and the reviewed cheat have different hashes. Renaming either file leaves its identity unchanged.
+
+The Windows-signed root (envelope 1) covers the series and files together. A delegated update (envelope 2) contains that root, its permanent authorization for a specific publisher key and map series, and the full list of additions signed by that key. The revision increases by one per appended file. A four-file batch on revision 13 becomes revision 17. The publisher cannot change series metadata, replace earlier files or add warnings.
+
+There is no renewal deadline or delegated file quota. Normal catalog size limits still apply. Once the app accepts a newer Windows root, it rejects the previous delegation, including after a restart. Offline clients receive revocations when they next fetch the updated catalog.
 
 - **Automatic** means a new release can qualify when independent checks agree. Ambiguous uploads, changes to existing releases and exceptions described for each series need review.
 - **Manual** means a reviewer approves new public hashes. A check in the app may still find an announcement or verify a qualifying local download.
 - **Review only** covers warnings and unofficial variants without a verified release channel.
 
-A file’s `source` takes priority. For a trusted file without a recorded page, LobbyWatch can show a link to the series community. A community link can help locate a post, but cannot verify a file. Only `download_url` provides a direct file link. Revision 12 has 116 trusted files with a source page and 57 with a series contact instead. Of those 173 files, 40 have direct downloads.
+A file’s `source` takes priority. For a trusted file without a recorded page, LobbyWatch can show the primary series link. A community link can help locate a post, but cannot verify a file. Only `download_url` provides a direct file link. Revision 13 has 116 trusted files with a source page and 57 with a primary series link instead. Of those 173 files, 40 have direct downloads.
 
 ## Releases covered
 
@@ -64,6 +74,6 @@ A trusted release may carry `latest_checked_utc` when the listed HTTPS publisher
 
 Host a **My catalog** export or an unsigned `releases.json` as a direct HTTPS file. Share the raw file link. **Add link** takes a local label and that address. A subscription shows claims and links, including stable Hive pages or Discord channel links that the author has permission to share. Opening a community link requires confirmation. Keep expiring attachments, private posts and credentials out of shared files.
 
-The client accepts schema 1 lists and schema 2 release lists with up to 10,000 entries and 4,000,000 bytes per list. It ignores series metadata from community subscriptions. Supply a name, SHA-256 and classification for each entry. The optional SHA-1 supports display and search. See [the personal format](../contracts/catalog.schema.json) and [the release format](releases.schema.json). Use HTTPS for clickable sources and downloads. Serve the file without redirects. An optional positive integer `revision` protects against accidental rollback. Increment it whenever entries change. A versioned list cannot revert to an unversioned one. Each successful response replaces only that subscription.
+The client accepts schema 1 lists and schema 2 or 3 release lists with up to 10,000 entries and 4,000,000 bytes per list. It ignores series metadata from community subscriptions. Supply a name, SHA-256 and classification for each entry. The optional SHA-1 supports display and search. See [the personal format](../contracts/catalog.schema.json) and [the release format](releases.schema.json). Use HTTPS for clickable sources and downloads. Serve the file without redirects. An optional positive integer `revision` protects against accidental rollback. Increment it whenever entries change. A versioned list cannot revert to an unversioned one. Each successful response replaces only that subscription.
 
 Community checks run about every six hours while monitoring, with a 15-minute retry delay after failure. Recipients can also use **Check selected**. A community file cannot grant official status, change a verdict, supply an advertised identity, schedule map downloads or provide a publisher check time. **Import** is a separate, confirmed action that copies personal decisions into the local catalog.
