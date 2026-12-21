@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "revision": 13,
+  "revision": 14,
   "series": [
     {
       "series_id": "battle-tanks",
@@ -240,7 +240,7 @@
       "series_id": "legion-td",
       "family": "Legion TD",
       "publisher": "LobbyWatch review",
-      "name": "Legion_TD_11.5-beta3_Team_OZE~2.w3x",
+      "name": "Legion_TD_11.5-beta3_Team_OZE.w3x",
       "version": "11.5-beta3",
       "sha1": "54bbd215eb44b1e5849539c0a9ab5aab68d61d1b",
       "sha256": "e491c001ebda66cae4c3d54f69e1032e79b939cfe9957c50f04f71b2adfafaa9",

@@ -4,19 +4,19 @@
 
 LobbyWatch can read and hash a map without a signature. A hash identifies the bytes. The signature tells the app that the holder of the LobbyWatch signing key approved the catalog that pairs those bytes with a release or warning. Changing a filename, a hash or a verdict in the catalog invalidates that signature. A verified match still depends on the quality of the original review.
 
-LobbyWatch embeds the signed `bundled.json` and its ECDSA public verification key (`public-key.der`) at build time. The online catalog can advance between builds. Revision 13 contains 173 trusted releases, three known cheats and one unofficial variant across ten series.
+LobbyWatch embeds the signed `bundled.json` and its ECDSA public verification key (`public-key.der`) at build time. The online catalog can advance between builds. Revision 14 contains 173 trusted releases, three known cheats and one unofficial variant across ten series.
 
 ## Series and sources
 
-**Use LobbyWatch 1.12.0-rc.46 or later for revision 13.** Older clients keep the last catalog they understand. The new reader also accepts previous signed catalogs.
+**Use LobbyWatch 1.12.0-rc.46 or later for revisions 13 and 14.** Older clients keep the last catalog they understand. The new reader also accepts previous signed catalogs.
 
 In schema 3, each record in `series` has a stable `series_id`. File records carry that ID and the current display name in `family`. Keep the ID when a display name changes. Each release series has exactly one `primary` source in `sources`. The `secondary` role identifies another reviewed page and `contact` identifies a community invitation. Only the primary identifies the release authority. Warning-only series have no release authority. A link never grants publishing permissions.
 
 - `edition` distinguishes release lines such as Classic and Reforged. YouTD files also record `tileset`.
-- `released_on` gives the publisher’s UTC calendar date where verified. Revision 13 includes 30 dates from GitHub releases. A missing date means unknown.
-- For warnings, `name` is an observed filename and `version` is the claimed version. Local copy suffixes can vary. The legitimate Legion TD beta3 and the reviewed cheat have different hashes. Renaming either file leaves its identity unchanged.
+- `released_on` gives the publisher’s UTC calendar date where verified. Revision 14 includes 30 dates from GitHub releases. A missing date means unknown.
+- Public `name` values omit Warcraft’s numbered local copy suffixes, such as `~1` and `~2`. The original hosted filename may be unknown. For warnings, `version` records the claimed version. In revision 14 the legitimate Legion TD beta3 and the reviewed cheat share a filename and version. Their hashes distinguish them.
 
-The Windows-signed root (envelope 1) covers the series and files together. A delegated update (envelope 2) contains that root, its permanent authorization for a specific publisher key and map series, and the full list of additions signed by that key. The revision increases by one per appended file. A four-file batch on revision 13 becomes revision 17. The publisher cannot change series metadata, replace earlier files or add warnings.
+The Windows-signed root (envelope 1) covers the series and files together. A delegated update (envelope 2) contains that root, its permanent authorization for a specific publisher key and map series, and the full list of additions signed by that key. The revision increases by one per appended file. A four-file batch on revision 14 becomes revision 18. The publisher cannot change series metadata, replace earlier files or add warnings.
 
 There is no renewal deadline or delegated file quota. Normal catalog size limits still apply. Once the app accepts a newer Windows root, it rejects the previous delegation, including after a restart. Offline clients receive revocations when they next fetch the updated catalog.
 
@@ -24,7 +24,7 @@ There is no renewal deadline or delegated file quota. Normal catalog size limits
 - **Manual** means a reviewer approves new public hashes. A check in the app may still find an announcement or verify a qualifying local download.
 - **Review only** covers warnings and unofficial variants without a verified release channel.
 
-A file’s `source` takes priority. For a trusted file without a recorded page, LobbyWatch can show the primary series link. A community link can help locate a post, but cannot verify a file. Only `download_url` provides a direct file link. Revision 13 has 116 trusted files with a source page and 57 with a primary series link instead. Of those 173 files, 40 have direct downloads.
+A file’s `source` takes priority. For a trusted file without a recorded page, LobbyWatch can show the primary series link. A community link can help locate a post, but cannot verify a file. Only `download_url` provides a direct file link. Revision 14 has 116 trusted files with a source page and 57 with a primary series link instead. Of those 173 files, 40 have direct downloads.
 
 ## Releases covered
 
