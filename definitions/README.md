@@ -1,22 +1,24 @@
 # LobbyWatch release definitions
 
-`releases.json` records map files reviewed by LobbyWatch. Each entry pairs a file’s **SHA-256** (its local identity) with its **SHA-1** (the hash Warcraft III advertises in custom-game lobbies), along with its classification (`trusted_release`, `known_cheat`, or `unofficial_variant`), map series (`family`), version and publisher. Private review notes stay outside the public catalog. Stable public `source` and `download_url` fields are included when available and omitted for releases distributed only in private channels.
+`releases.json` records map files reviewed by LobbyWatch. Each entry records the file’s **SHA-256**, its **SHA-1** when available for lobby matching, its classification (`trusted_release`, `known_cheat`, or `unofficial_variant`), map series (`family`), version and publisher. Private review notes stay outside the public catalog. Stable public `source` and `download_url` fields are included when available and omitted for releases distributed only in private channels.
 
 LobbyWatch can read and hash a map without a signature. A hash identifies the bytes. The signature tells the app that the holder of the LobbyWatch signing key approved the catalog that pairs those bytes with a release or warning. Changing a filename, a hash or a verdict in the catalog invalidates that signature. A verified match still depends on the quality of the original review.
 
-LobbyWatch embeds the signed `bundled.json` and its ECDSA public verification key (`public-key.der`) at build time. The online catalog can advance between builds. Revision 14 contains 173 trusted releases, three known cheats and one unofficial variant across ten series.
+LobbyWatch embeds the signed `bundled.json` and its ECDSA public verification key (`public-key.der`) at build time. The online catalog can advance between builds. For the current revision and complete list, see [the catalog](releases.json).
+
+A lobby advertises a SHA-1. Two reviewed Legion TD 11.5-beta2 modifications can be identified by that value before download. Three older modifications have only a SHA-256. For those files LobbyWatch needs a local copy or a previously measured pair of hashes. A filename alone cannot identify a known cheat.
 
 ## Series and sources
 
-**Use LobbyWatch 1.12.0-rc.46 or later for revisions 13 and 14.** Older clients keep the last catalog they understand. The new reader also accepts previous signed catalogs.
+Schema 4 allows an empty `sha1` only for `known_cheat` entries without a download URL. Trusted releases and unofficial variants require both digests. Older clients retain their previous verified catalog. The current reader also accepts schemas 1–3.
 
-In schema 3, each record in `series` has a stable `series_id`. File records carry that ID and the current display name in `family`. Keep the ID when a display name changes. Each release series has exactly one `primary` source in `sources`. The `secondary` role identifies another reviewed page and `contact` identifies a community invitation. Only the primary identifies the release authority. Warning-only series have no release authority. A link never grants publishing permissions.
+In schemas 3 and 4, each record in `series` has a stable `series_id`. File records carry that ID and the current display name in `family`. Keep the ID when a display name changes. Each release series has exactly one `primary` source in `sources`. The `secondary` role identifies another reviewed page and `contact` identifies a community invitation. Only the primary identifies the release authority. Warning-only series have no release authority. A link never grants publishing permissions.
 
 - `edition` distinguishes release lines such as Classic and Reforged. YouTD files also record `tileset`.
-- `released_on` gives the publisher’s UTC calendar date where verified. Revision 14 includes 30 dates from GitHub releases. A missing date means unknown.
-- Public `name` values omit Warcraft’s numbered local copy suffixes, such as `~1` and `~2`. The original hosted filename may be unknown. For warnings, `version` records the claimed version. In revision 14 the legitimate Legion TD beta3 and the reviewed cheat share a filename and version. Their hashes distinguish them.
+- `released_on` gives the publisher’s UTC calendar date where verified. A missing date means unknown.
+- Public `name` values omit Warcraft’s numbered local copy suffixes, such as `~1` and `~2`. The original hosted filename may be unknown. For warnings, `version` records the claimed version. The legitimate Legion TD beta3 and the reviewed cheat share a filename and version. Their hashes distinguish them.
 
-The Windows-signed root (envelope 1) covers the series and files together. A delegated update (envelope 2) contains that root, its permanent authorization for a specific publisher key and map series, and the full list of additions signed by that key. The revision increases by one per appended file. A four-file batch on revision 14 becomes revision 18. The publisher cannot change series metadata, replace earlier files or add warnings.
+The Windows-signed root (envelope 1) covers the series and files together. A delegated update (envelope 2) contains that root, its permanent authorization for a specific publisher key and map series, and the full list of additions signed by that key. The revision increases by one per appended file. The publisher cannot change series metadata, replace earlier files or add warnings.
 
 There is no renewal deadline or delegated file quota. Normal catalog size limits still apply. Once the app accepts a newer Windows root, it rejects the previous delegation, including after a restart. Offline clients receive revocations when they next fetch the updated catalog.
 
@@ -24,15 +26,15 @@ There is no renewal deadline or delegated file quota. Normal catalog size limits
 - **Manual** means a reviewer approves new public hashes. A check in the app may still find an announcement or verify a qualifying local download.
 - **Review only** covers warnings and unofficial variants without a verified release channel.
 
-A file’s `source` takes priority. For a trusted file without a recorded page, LobbyWatch can show the primary series link. A community link can help locate a post, but cannot verify a file. Only `download_url` provides a direct file link. Revision 14 has 116 trusted files with a source page and 57 with a primary series link instead. Of those 173 files, 40 have direct downloads.
+A file’s `source` takes priority. For a trusted file without a recorded page, LobbyWatch can show the primary series link. A community link can help locate a post, but cannot verify a file. Only `download_url` provides a direct file link.
 
 ## Releases covered
 
-- **Legion TD** — 16 [Team OZE releases](https://github.com/team-oze/Legion-TD/releases) including the official 11.5-beta3, plus a separately hashed modified version of beta3 (`known_cheat`)
+- **Legion TD** — 16 [Team OZE releases](https://github.com/team-oze/Legion-TD/releases) including the official 11.5-beta3, plus six reviewed modifications (`known_cheat`)
 - **Tower Survivors** — 73 trusted releases from 1.25.1 through 1.95. Publishers can skip numbers. A jump such as 1.90 to 1.95 does not establish that each intermediate version exists. The 2.0 warning identifies one reviewed cheat file.
 - **Tower Survivors: Endless Ascension** — 3.2 (`known_cheat`) and 3.4 (`unofficial_variant`)
 - **Battle Tanks** — 20 files from 9.15 beta 2 through 9.23c, including three betas. The [public download page](https://btanks.net/wordpress/downloads/) can trail the publisher’s release channel.
-- **Direct Strike** — [6.5.13f](https://www.hiveworkshop.com/threads/direct-strike.328159/) from revision 9. The patch feed alone cannot identify a file.
+- **Direct Strike** — [6.5.13f](https://www.hiveworkshop.com/threads/direct-strike.328159/). The patch feed alone cannot identify a file.
 - **[Xnd Hero Siege](https://www.hiveworkshop.com/threads/xnd-hero-siege-1-55.316255/)** — 1.53 and 1.55. Both maps come in the 1.55 ZIP. Each playable file has its own pair of hashes. Version 1.53 shows as an older release.
 - **DBZ Tribute** — 37 trusted Elite files including 2.1md and seven Rando variants, 14 [Reforged files](https://github.com/dbz-tribute-reforged/dbz-tribute-reforged/releases) from 1.02 through 2.1e, and Hollow 3.9.1 (`trusted_release`)
 - **[YouTD](https://youtd.co/)** — Reforged 1.2 R2 Icecrown and Ruins, the three 1.2 R1 tilesets, and Classic 1.2d Icecrown, Ruins, Ashenvale and Dungeon.
@@ -48,7 +50,7 @@ A file’s `source` takes priority. For a trusted file without a recorded page, 
 
 Version comparisons use comparable releases in the same series and keep YouTD Classic and Reforged separate. A known cheat still takes priority. A conflicting hash for a specific recorded release or a higher claim contradicted by a successful publisher check within 30 minutes can trigger **Fake map**. Fetching the signed catalog does not refresh the publisher’s check time.
 
-Revision 7 adds 16 Legion TD and 13 DBZ Tribute Reforged files. All 16 Legion TD assets matched the publisher’s SHA-256. Older Reforged assets were measured directly from their GitHub release downloads. Revision 6 added 72 Tower Survivors and 36 DBZ Tribute Elite files. The original release posts came from the same account as each family’s previously verified release. Historical records make no claim about the latest version. A family page may only offer the current release.
+A publisher page may offer only the current release. A historical record identifies specific file contents even when a download has moved.
 
 ## Browse by map series
 
@@ -62,9 +64,9 @@ For Xnd Hero Siege, open the source in LobbyWatch, approve the ZIP download and 
 
 ## Signed definitions feed
 
-Starting with rc.125, LobbyWatch uses [the signed GitHub feed](https://raw.githubusercontent.com/g3v0/lobbywatch-definitions/main/definitions/bundled.json) automatically. Open **Advanced mode → Catalog updates**, select **LobbyWatch** and choose **Check selected** to check immediately.
+LobbyWatch uses [the signed GitHub feed](https://raw.githubusercontent.com/g3v0/lobbywatch-definitions/main/definitions/bundled.json) automatically. Open **Advanced mode → Catalog updates**, select **LobbyWatch** and choose **Check selected** to check immediately.
 
-To use a mirror, enter the direct HTTPS URL of its signed `bundled.json` under **Signed feed…** and choose **Save address**. Clear that field to use the first available address from `MAPWARD_DEFINITIONS_URL`, `definitions-url.txt` beside `LobbyWatch.exe`, or the built-in GitHub feed. Restart after changing the file or environment.
+To use a mirror, enter the direct HTTPS URL of its signed `bundled.json` under **Signed feed…** and choose **Save address**. Clear that field to use the first available address from `LOBBYWATCH_DEFINITIONS_URL`, `definitions-url.txt` beside `LobbyWatch.exe`, or the built-in GitHub feed. Restart after changing the file or environment.
 
 While monitoring, LobbyWatch checks the enabled feed about every 30 minutes and verifies the response with its embedded public key. If the signature is invalid, the revision is older, or the feed is offline, LobbyWatch keeps using the catalog it already accepted. The LobbyWatch row shows the saved revision. Disabling that row suspends its signed decisions, including known cheats, until re-enabled.
 

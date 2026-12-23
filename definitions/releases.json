@@ -1,6 +1,6 @@
 {
-  "schema_version": 3,
-  "revision": 14,
+  "schema_version": 4,
+  "revision": 17,
   "series": [
     {
       "series_id": "battle-tanks",
@@ -240,6 +240,56 @@
       "series_id": "legion-td",
       "family": "Legion TD",
       "publisher": "LobbyWatch review",
+      "name": "Legion_TD_11.4c-hf9_Team_OZE.w3x",
+      "version": "11.4c-hf9",
+      "sha1": "",
+      "sha256": "21ff2a02b3c89b33d48d4f92dede1842297ea81d4bd8dd3dcae551da1868b01b",
+      "classification": "known_cheat"
+    },
+    {
+      "series_id": "legion-td",
+      "family": "Legion TD",
+      "publisher": "LobbyWatch review",
+      "name": "Legion_TD_11.4c-hf9_Team_OZE.w3x",
+      "version": "11.4c-hf9",
+      "sha1": "",
+      "sha256": "08d93cb0b5e19bdb1dba2761959b9efee99222a1d5801ec2bf0d7abeaeeb989a",
+      "classification": "known_cheat"
+    },
+    {
+      "series_id": "legion-td",
+      "family": "Legion TD",
+      "publisher": "LobbyWatch review",
+      "name": "Legion_TD_11.4c-hf10_Team_OZE.w3x",
+      "version": "11.4c-hf10",
+      "sha1": "",
+      "sha256": "cb0d972bc79277aa1f1a8d29bd2c98906a2d3670c07f43cde5e57d558c29d508",
+      "classification": "known_cheat"
+    },
+    {
+      "series_id": "legion-td",
+      "family": "Legion TD",
+      "publisher": "LobbyWatch review",
+      "name": "Legion_TD_11.5-beta2_Team_OZE.w3x",
+      "version": "11.5-beta2",
+      "sha1": "5e68104b1a823c1422b885ea586a331afb1f6d0a",
+      "sha256": "94c89ee38600ea605cefea3e0d6b92276f9bf6192f71a96d5b993d56492c82c7",
+      "classification": "known_cheat"
+    },
+    {
+      "series_id": "legion-td",
+      "family": "Legion TD",
+      "publisher": "LobbyWatch review",
+      "name": "Legion_TD_11.5-beta2_Team_OZE.w3x",
+      "version": "11.5-beta2",
+      "sha1": "ba72afba655d6335c6214aa5928ee0b30ffb1884",
+      "sha256": "1c102022ddc4239a3a51e0e3de488a929241ebb744106ec53ea8afe57169f781",
+      "classification": "known_cheat"
+    },
+    {
+      "series_id": "legion-td",
+      "family": "Legion TD",
+      "publisher": "LobbyWatch review",
       "name": "Legion_TD_11.5-beta3_Team_OZE.w3x",
       "version": "11.5-beta3",
       "sha1": "54bbd215eb44b1e5849539c0a9ab5aab68d61d1b",
@@ -260,7 +310,7 @@
     {
       "series_id": "tower-survivors",
       "family": "Tower Survivors",
-      "publisher": "MapWard review",
+      "publisher": "LobbyWatch review",
       "name": "TowerSurvivorsv2.0.w3x",
       "version": "2.0",
       "sha1": "b365186f858e016f5af72a40846c52ca0ae15bad",
@@ -271,7 +321,7 @@
     {
       "series_id": "tower-survivors-endless-ascension",
       "family": "Tower Survivors: Endless Ascension",
-      "publisher": "MapWard review",
+      "publisher": "LobbyWatch review",
       "name": "TowerSurvivors-EndlessAscension-v3.2.w3x",
       "version": "3.2",
       "sha1": "b8e8b1973b4f97474d06522ac926ea96c55f814d",
@@ -281,7 +331,7 @@
     {
       "series_id": "tower-survivors-endless-ascension",
       "family": "Tower Survivors: Endless Ascension",
-      "publisher": "MapWard review",
+      "publisher": "LobbyWatch review",
       "name": "TowerSurvivors-EndlessAscension-v3.4.w3x",
       "version": "3.4",
       "sha1": "97c1ae9e90c0c0ca82e8eba8e8e708876d1d10ac",

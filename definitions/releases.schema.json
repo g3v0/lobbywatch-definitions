@@ -4,11 +4,11 @@
   "type": "object",
   "additionalProperties": false,
   "required": ["schema_version", "revision", "entries"],
-  "if": {"properties": {"schema_version": {"enum": [2, 3]}}},
+  "if": {"properties": {"schema_version": {"enum": [2, 3, 4]}}},
   "then": {"required": ["series"]},
   "else": {"not": {"required": ["series"]}},
   "allOf": [{
-    "if": {"properties": {"schema_version": {"const": 3}}},
+    "if": {"properties": {"schema_version": {"enum": [3, 4]}}},
     "then": {"properties": {
       "series": {"items": {
         "required": ["series_id", "sources"],
@@ -26,12 +26,19 @@
       "entries": {"items": {"not": {"anyOf": [{"required": ["series_id"]}, {"required": ["edition"]},
         {"required": ["tileset"]}, {"required": ["released_on"]}]}}}
     }}
+  }, {
+    "if": {"properties": {"schema_version": {"const": 4}}},
+    "then": {"properties": {"entries": {"items": {
+      "if": {"properties": {"sha1": {"const": ""}}},
+      "then": {"properties": {"classification": {"const": "known_cheat"}}, "not": {"required": ["download_url"]}}
+    }}}},
+    "else": {"properties": {"entries": {"items": {"properties": {"sha1": {"minLength": 40}}}}}}
   }],
   "$defs": {
     "seriesId": {"type": "string", "maxLength": 80, "pattern": "^[a-z][a-z0-9]*(-[a-z0-9]+)*$"}
   },
   "properties": {
-    "schema_version": {"enum": [1, 2, 3]},
+    "schema_version": {"enum": [1, 2, 3, 4]},
     "revision": {"type": "integer", "minimum": 1, "maximum": 2147483647},
     "series": {
       "type": "array",
@@ -90,7 +97,7 @@
           "publisher": {"type": "string", "minLength": 1, "maxLength": 128},
           "name": {"type": "string", "minLength": 5, "maxLength": 255, "pattern": "^[^/\\\\:*?\"<>|]+\\.[wW]3[xXmM]$"},
           "version": {"type": "string", "minLength": 1, "maxLength": 128},
-          "sha1": {"type": "string", "pattern": "^[a-f0-9]{40}$"},
+          "sha1": {"type": "string", "pattern": "^([a-f0-9]{40})?$"},
           "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
           "classification": {"enum": ["trusted_release", "known_cheat", "unofficial_variant"]},
           "source": {"type": "string", "maxLength": 2048, "pattern": "^($|https://)"},
