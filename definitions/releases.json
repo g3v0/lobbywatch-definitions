@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "revision": 21,
+  "revision": 22,
   "series": [
     {
       "series_id": "battle-tanks",
@@ -2381,6 +2381,17 @@
       "sha1": "e81564fa69ab07dbecdc9789c414c7bc3525387a",
       "sha256": "5042eba2497a2e241f8d9f5963c5136956df3696de6a8cf3e47a2281cea58c2d",
       "classification": "unofficial_variant"
+    },
+    {
+      "family": "Tower Survivors",
+      "publisher": "Nethalythic",
+      "name": "TowerSurvivorsv1.96.w3x",
+      "version": "1.96",
+      "classification": "trusted_release",
+      "sha256": "28fc4f82f5b8268e04b13cd50804813bf70022f462f4b10eb61e6551a33dcf19",
+      "source": "https://www.hiveworkshop.com/threads/tower-survivors.353429/",
+      "sha1": "3d07bf99ceec2568ca222b86bc05cdb0e7a7a705",
+      "series_id": "tower-survivors"
     }
   ]
 }
