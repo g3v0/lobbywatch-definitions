@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "revision": 20,
+  "revision": 21,
   "series": [
     {
       "series_id": "battle-tanks",
@@ -2371,6 +2371,16 @@
       "edition": "Battle.net",
       "sha1": "5845bb325c5111bf9938ea48cfb822022bd1991e",
       "series_id": "legion-td"
+    },
+    {
+      "series_id": "legion-td",
+      "family": "Legion TD",
+      "publisher": "LobbyWatch review",
+      "name": "Legion_TD_11.0a-HF2_TeamOZE.w3x",
+      "version": "11.0a-HF2",
+      "sha1": "e81564fa69ab07dbecdc9789c414c7bc3525387a",
+      "sha256": "5042eba2497a2e241f8d9f5963c5136956df3696de6a8cf3e47a2281cea58c2d",
+      "classification": "unofficial_variant"
     }
   ]
 }
